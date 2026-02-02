@@ -1,0 +1,8 @@
+<resources>
+    <color name="purple_primary">#6C63FF</color>
+    <color name="cyan_accent">#2DE2E6</color>
+    <color name="dark_background">#121212</color>
+    <color name="dark_surface">#1E1E1E</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
